@@ -1,31 +1,22 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:05070D,35:111827,65:0EA5E9,100:F59E0B&height=260&section=header&text=IRANNA%20WARAD&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=JAVA%20DEVELOPER%20%7C%20FULL-STACK%20%7C%20AI%2FML&descAlignY=58&descSize=17&animation=twinkling" alt="Iranna Warad - Java Developer, Full Stack and AI/ML"/>
+<a href="https://irannamwarad12.netlify.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
 
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&width=750&lines=building+real-world+software+projects;Java+%C2%B7+Spring+Boot+%C2%B7+Python+%C2%B7+AI%2FML;learning+%E2%86%92+building+%E2%86%92+improving;turning+ideas+into+working+applications" alt="Developer typing animation"/>
-
-<br>
-
-<a href="https://github.com/IrannaMadiw alappaWarad">
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
 <img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-<a href="https://www.linkedin.com/in/iranna-m-warad-a15347338">
+
+<a href="https://www.linkedin.com/in/iranna-m-warad">
 <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/IrannaMadiw alappaWarad?tab=repositories">
-<img src="https://img.shields.io/badge/PROJECTS-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/>
 </a>
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=IrannaMadiw alappaWarad&color=0EA5E9&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://img.shields.io/badge/OPEN_TO_INTERNSHIPS-F59E0B?style=for-the-badge&labelColor=05070D" alt="Open to internships"/>
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0EA5E9&height=3&section=header" alt=""/>
 
 ## 👨‍💻 About Me
 
