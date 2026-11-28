@@ -1,50 +1,59 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:05070D,35:111827,65:0EA5E9,100:F59E0B&height=260&section=header&text=IRANNA%20WARAD&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=JAVA%20DEVELOPER%20%7C%20FULL-STACK%20%7C%20AI%2FML&descAlignY=58&descSize=17&animation=twinkling" alt="Iranna Warad - Java Developer, Full Stack and AI/ML"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:05070D,35:111827,65:0EA5E9,100:F59E0B&height=260&section=header&text=IRANNA%20WARAD&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=JAVA%20DEVELOPER%20%7C%20FULL-STACK%20%7C%20AI%2FML&descAlignY=58&descSize=17&animation=twinkling" width="100%" alt="Iranna Warad"/>
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&width=750&lines=building+real-world+software+projects;Java+%C2%B7+Spring+Boot+%C2%B7+Python+%C2%B7+AI%2FML;learning+%E2%86%92+building+%E2%86%92+improving;turning+ideas+into+working+applications" alt="Developer typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&width=750&lines=building+real-world+software+projects;Java+%C2%B7+Spring+Boot+%C2%B7+Python+%C2%B7+AI%2FML;learning+%E2%86%92+building+%E2%86%92+improving;turning+ideas+into+working+applications" alt="Typing animation"/>
 
-<br>
-<div align="center">
+<br><br>
 
 <a href="https://irannamwarad12.netlify.app/">
 <img src="https://img.shields.io/badge/PORTFOLIO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>
-
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<a href="https://github.com/IrannaMadiwalappaWarad">
 <img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-
-<a href="https://www.linkedin.com/in/iranna-m-warad">
+<a href="https://www.linkedin.com/in/iranna-m-warad-a15347338">
 <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <br><br>
 
-<img src="https://img.shields.io/badge/OPEN_TO_INTERNSHIPS-F59E0B?style=for-the-badge&labelColor=05070D" alt="Open to internships"/>
+<img src="https://img.shields.io/badge/OPEN_TO-INTERNSHIPS-F59E0B?style=for-the-badge&labelColor=05070D" alt="Open to internships"/>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0EA5E9&height=3&section=header" width="100%" alt=""/>
+
+<div align="center">
+
+### Building. Learning. Solving real-world problems with code.
+
+*Turning ideas into applications through continuous learning and practical development.*
 
 </div>
 
 ## 👨‍💻 About Me
 
-<div align="center">
+I'm **Iranna Warad**, a Computer Science Engineering student at Alva's Institute of Engineering and Technology, passionate about software development, Java backend engineering, full-stack development, and Artificial Intelligence.
 
-**Building. Learning. Solving real-world problems with code.**
+I enjoy building practical applications, solving programming challenges, exploring emerging technologies, and continuously improving my development skills.
 
-</div>
-
-I'm a Computer Science Engineering student passionate about software development, Java backend engineering, full-stack web development, and Artificial Intelligence.
-
-I enjoy turning ideas into functional applications, exploring new technologies, and building projects that solve practical problems. Currently strengthening my foundation in Data Structures & Algorithms, backend development, databases, and AI/ML.
+- 💻 Interested in Java Full-Stack Development.
+- ☕ Working with Java, Spring Boot, and REST APIs.
+- 🐍 Exploring Python and Machine Learning.
+- 🗄️ Learning database design and integration.
+- 🧠 Practicing Data Structures and Algorithms.
+- 🚀 Building projects that solve real-world problems.
+- 🎯 Actively looking for software development internships.
 
 ```java
 class Developer {
 
     String name = "Iranna Warad";
     String role = "Computer Science Engineering Student";
+
     String[] interests = {
         "Java Development",
         "Full-Stack Development",
@@ -53,13 +62,13 @@ class Developer {
         "Problem Solving"
     };
 
-    String currentlyLearning = "Building scalable applications with Spring Boot";
+    String currentlyLearning = "Spring Boot & AI/ML";
 
     String mindset = "Learn -> Build -> Debug -> Improve";
 }
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F59E0B,100:0EA5E9&height=3&section=header" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F59E0B,100:0EA5E9&height=3&section=header" width="100%" alt=""/>
 
 ## ⚡ What I'm Working On
 
@@ -74,8 +83,9 @@ class Developer {
 + Spring Boot & REST APIs
 + Full-Stack Web Development
 + Database Design & Integration
++ Authentication & Authorization
 + Git & GitHub
-+ Building practical projects
++ Building practical applications
 ```
 
 </td>
@@ -87,9 +97,10 @@ class Developer {
 + Data Structures & Algorithms
 + Artificial Intelligence
 + Machine Learning
-+ Model building with Python
-+ Backend architecture
-+ Software engineering practices
++ Data Preprocessing
++ Model Building & Evaluation
++ Backend Architecture
++ Software Engineering
 ```
 
 </td>
@@ -102,7 +113,7 @@ class Developer {
 <tr>
 <td align="center">💡<br><b>LEARN</b><br><sub>Understand the fundamentals.</sub></td>
 <td>→</td>
-<td align="center">⚙️<br><b>BUILD</b><br><sub>Turn concepts into projects.</sub></td>
+<td align="center">⚙️<br><b>BUILD</b><br><sub>Turn ideas into projects.</sub></td>
 <td>→</td>
 <td align="center">🐛<br><b>DEBUG</b><br><sub>Learn from every problem.</sub></td>
 <td>→</td>
@@ -112,7 +123,7 @@ class Developer {
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0EA5E9,100:F59E0B&height=3&section=header" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0EA5E9,100:F59E0B&height=3&section=header" width="100%" alt=""/>
 
 ## 🛠️ Tech Stack
 
@@ -122,7 +133,7 @@ class Developer {
 
 <img src="https://skillicons.dev/icons?i=java,python,c,cpp,js&theme=dark" alt="Java, Python, C, C++, JavaScript"/>
 
-### Web Development
+### Frontend Development
 
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap&theme=dark" alt="HTML, CSS, Bootstrap"/>
 
@@ -140,11 +151,11 @@ class Developer {
 
 ### Tools & Development Environment
 
-<img src="https://skillicons.dev/icons?i=git,github,eclipse,vscode,idea&theme=dark" alt="Git, GitHub, Eclipse, VS Code, IntelliJ"/>
+<img src="https://skillicons.dev/icons?i=git,github,eclipse,vscode&theme=dark" alt="Git, GitHub, Eclipse, VS Code"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F59E0B,100:0EA5E9&height=3&section=header" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F59E0B,100:0EA5E9&height=3&section=header" width="100%" alt=""/>
 
 ## 🚀 Featured Projects
 
@@ -152,15 +163,27 @@ class Developer {
 <tr>
 <td width="50%" valign="top">
 
-### 🎓 College Management Portal
+### 🎓 EduDash – College Management Portal
 
-**Student Management Web Application**
+**Full-Stack Academic Management System**
 
-Developing a college management portal with student records, attendance management, notices, search functionality, and dashboard features.
+A web-based college management application designed to digitize and centralize academic and administrative operations for Admin, Faculty, and Students.
 
-`Java` `Spring Boot` `MongoDB` `HTML` `CSS` `JavaScript`
+**Key Features**
+- Role-based dashboards
+- JWT-based authentication
+- Student and Faculty management
+- Attendance management
+- Digital notice board
+- Academic calendar
+- Search and filtering
+- Responsive interface
 
-<a href="https://github.com/IrannaMadiw alappaWarad/college-management-portal">
+**Tech Stack**
+
+`Java 21` `Spring Boot` `Spring Security` `JWT` `MongoDB` `HTML` `CSS` `JavaScript` `Bootstrap`
+
+<a href="https://github.com/IrannaMadiwalappaWarad/college-management-portal">
 <img src="https://img.shields.io/badge/VIEW%20PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="View project"/>
 </a>
 
@@ -173,7 +196,16 @@ Developing a college management portal with student records, attendance manageme
 
 An ML-based project exploring email threat classification using text processing and machine learning techniques to identify suspicious emails.
 
-`Python` `Scikit-learn` `TF-IDF` `Random Forest`
+**Key Features**
+- Text preprocessing
+- TF-IDF feature extraction
+- Machine learning classification
+- Threat prediction
+- Model evaluation
+
+**Tech Stack**
+
+`Python` `Scikit-learn` `TF-IDF` `Random Forest` `Pandas` `Streamlit`
 
 </td>
 </tr>
@@ -183,22 +215,40 @@ An ML-based project exploring email threat classification using text processing 
 
 ### 📸 Smart Attendance System
 
-**Face Recognition-Based Attendance**
+**Face Recognition-Based Attendance Automation**
 
-A Python-based attendance system using computer vision to recognize faces, record attendance, and automate attendance monitoring.
+A Python-based attendance application that uses computer vision and machine learning techniques to recognize faces and automate attendance recording.
 
-`Python` `OpenCV` `KNN` `Pandas` `Streamlit`
+**Key Features**
+- Face detection
+- Face recognition
+- Automated attendance marking
+- Attendance records
+- Firebase integration
+- Streamlit dashboard
+
+**Tech Stack**
+
+`Python` `OpenCV` `KNN` `Pandas` `Streamlit` `Firebase`
 
 </td>
 <td width="50%" valign="top">
 
 ### 🗄️ Smart Queue Management System
 
-**Database Management Project**
+**Database Management Application**
 
-A database-driven application designed to manage queues and organize service flow using database concepts and Java web technologies.
+A database-driven application designed to organize queues and improve service management through Java web technologies.
 
-`Java` `Servlets` `MySQL` `JDBC` `Tomcat`
+**Key Features**
+- Queue management
+- Database integration
+- Java web application
+- Structured data management
+
+**Tech Stack**
+
+`Java` `Servlets` `JDBC` `MySQL` `Apache Tomcat`
 
 </td>
 </tr>
@@ -212,103 +262,129 @@ A database-driven application designed to manage queues and organize service flo
 
 A financial web application developed using Spring Boot and database integration, focusing on backend development and web application fundamentals.
 
-`Java` `Spring Boot` `MySQL` `Web Development`
+**Tech Stack**
+
+`Java` `Spring Boot` `MySQL` `HTML` `CSS` `JavaScript`
 
 </td>
 <td width="50%" valign="top">
 
-### 🧩 More Projects
+### 🧠 AI & ML Experiments
 
-Exploring backend systems, web applications, machine learning experiments, database projects, and practical problem-solving through code.
+**Learning Through Practical Implementation**
 
-`Learning` `Experimenting` `Building`
+Exploring machine learning fundamentals, data preprocessing, regression, classification, clustering, dimensionality reduction, and model evaluation.
+
+**Tech Stack**
+
+`Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib`
 
 </td>
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0EA5E9,100:F59E0B&height=3&section=header" alt=""/>
+<div align="center">
+
+<a href="https://github.com/IrannaMadiwalappaWarad?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore all projects"/>
+</a>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0EA5E9,100:F59E0B&height=3&section=header" width="100%" alt=""/>
+
+## 🏆 Achievements & Recognition
+
+<table width="100%">
+<tr>
+<td align="center" width="50%">
+
+### 🏅 Cardano Hackathon Asia
+
+**IBW 2025 Edition**
+
+Top 112 recognition
+
+Participated in the Cardano Hackathon Asia journey, exploring blockchain concepts and Cardano Life Agents.
+
+</td>
+<td align="center" width="50%">
+
+### 🇮🇳 VBYLD 2027
+
+**District Championship – PPT Round**
+
+Selected to represent Belagavi District, Karnataka, in the Viksit Bharat Young Leaders Dialogue journey.
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+### 💻 Hackathon Participation
+
+**HackToFuture 4.0**
+
+Participated in a technical hackathon, exploring innovation, teamwork, and practical problem-solving.
+
+</td>
+<td align="center" width="50%">
+
+### 🎓 Continuous Learning
+
+**Technical Workshops & Challenges**
+
+Exploring AI Security, LLMs, MCP, RAG, AI Agents, and emerging technologies.
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F59E0B,100:0EA5E9&height=3&section=header" width="100%" alt=""/>
 
 ## 📚 Currently Focused On
 
 <div align="center">
 
-| Area | Focus |
-|---|---|
-| ☕ Java | Core Java, OOP, problem solving |
-| 🌱 Spring Boot | REST APIs, backend development, project building |
-| 🧩 DSA | Arrays, strings, HashSet, problem-solving patterns |
-| 🗃️ Databases | SQL, MongoDB, database integration |
-| 🐍 Python | Programming and data handling |
-| 🧠 AI/ML | Data preprocessing, ML algorithms, model evaluation |
-| 🌐 Web | HTML, CSS, JavaScript, frontend-backend integration |
+| Area | Learning Focus |
+|:---|:---|
+| ☕ Java | Core Java, OOP, Collections, Problem Solving |
+| 🌱 Spring Boot | REST APIs, Spring Security, Backend Development |
+| 🧩 DSA | Arrays, Strings, HashSet, Algorithms |
+| 🗄️ Databases | SQL, MongoDB, Database Integration |
+| 🐍 Python | Programming, Data Handling, Automation |
+| 🧠 AI/ML | Data Preprocessing, ML Algorithms, Model Evaluation |
+| 🌐 Web Development | HTML, CSS, JavaScript, Frontend-Backend Integration |
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F59E0B,100:0EA5E9&height=3&section=header" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0EA5E9,100:F59E0B&height=3&section=header" width="100%" alt=""/>
 
-## 🏆 Achievements & Experience
+## 🌐 Let's Connect
 
 <div align="center">
 
-<table width="100%">
-<tr>
-<td align="center" width="33%">
-
-**🎯 Hackathons**
-
-Hackathon participation  
-& technical challenges
-
-</td>
-<td align="center" width="33%">
-
-**💡 Project Development**
-
-Building practical  
-software projects
-
-</td>
-<td align="center" width="33%">
-
-**📈 Continuous Learning**
-
-Java · Full-Stack  
-AI & Machine Learning
-
-</td>
-</tr>
-</table>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0EA5E9,100:F59E0B&height=3&section=header" alt=""/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0EA5E9,100:F59E0B&height=3&section=header" alt=""/>
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/IrannaMadiw alappaWarad" title="GitHub">
-<img src="https://cdn.simpleicons.org/github/FFFFFF" width="34" height="34" alt="GitHub"/>
+<a href="https://irannamwarad12.netlify.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>
-&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/iranna-m-warad-a15347338" title="LinkedIn">
-<img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="34" height="34" alt="LinkedIn"/>
+
+<a href="https://github.com/IrannaMadiwalappaWarad">
+<img src="https://img.shields.io/badge/GITHUB-Explore%20Projects-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<a href="https://www.linkedin.com/in/iranna-m-warad-a15347338">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <br><br>
 
 ### `LEARN · BUILD · SOLVE · REPEAT`
 
-<sub>Building my skills one project and one problem at a time.</sub>
+<sub>Building practical projects, solving problems, and improving every day.</sub>
 
 <br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05070D,35:111827,65:0EA5E9,100:F59E0B&height=130&section=footer" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05070D,35:111827,65:0EA5E9,100:F59E0B&height=130&section=footer" width="100%" alt="Footer"/>
 
 <sub>Driven by curiosity · Powered by code · Focused on growth</sub>
 
